@@ -1,4 +1,4 @@
-# Esmael Ahmed Abdu — Engineering & Research Portfolio
+# Esmael Ahmed Abdu —  Portfolio
 
 [![Live Site](https://img.shields.io/badge/Live-esmaelahmed.appfactoryacademy.edu.et-0F172A?style=flat-square)](https://esmaelahmed.appfactoryacademy.edu.et)
 [![Next.js](https://img.shields.io/badge/Next.js_16-Static_Export-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/)
